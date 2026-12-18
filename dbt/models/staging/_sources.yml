@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: enterprise_surveys
+        description: World Bank Enterprise Surveys indicators from the Data360 API, every breakdown.
+      - name: wdi
+        description: World Development Indicators from the Data360 API.
+      - name: ember_yearly
+        description: Ember yearly electricity data (CC BY 4.0), generation, capacity and emissions by source.
+      - name: peeringdb_fac
+        description: PeeringDB facilities, research download under the PeeringDB AUP. Not republished.

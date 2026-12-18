@@ -1,0 +1,25 @@
+version: 2
+models:
+  - name: mart_country_power
+    columns:
+      - name: iso2
+        data_tests: [unique, not_null]
+      - name: tests_passed
+        data_tests: [not_null, {expression_is_true: {arguments: {expression: "tests_passed between 0 and 3"}}}]
+    data_tests:
+      - row_count_at_least: {arguments: {minimum: 55}}
+  - name: mart_outage_bands
+    columns:
+      - name: outage_band
+        data_tests: [unique, not_null]
+  - name: mart_outage_trend
+    data_tests:
+      - unique_combination: {arguments: {columns: [iso3, survey_year]}}
+  - name: mart_continent_grid
+    columns:
+      - name: continent
+        data_tests: [unique, not_null]
+  - name: mart_checks
+    columns:
+      - name: status
+        data_tests: [{accepted_values: {arguments: {values: [pass, explained]}}}]

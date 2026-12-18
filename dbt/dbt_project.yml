@@ -1,0 +1,17 @@
+name: power
+version: "1.0.0"
+profile: power
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+vars:
+  dc_mw: 20                 # a mid-sized colocation data centre drawing 20 MW around the clock
+  recent_survey_year: 2020  # surveys from this year on count as current
+models:
+  power:
+    staging: {+materialized: view, +schema: staging}
+    marts: {+materialized: table, +schema: marts}
+seeds:
+  power:
+    +schema: reference

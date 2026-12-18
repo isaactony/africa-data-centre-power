@@ -1,0 +1,9 @@
+check_name,observed,expected,status,note
+African countries in the country table,55,55,pass,
+Ember clean and fossil shares adding to about 100%,54,54,pass,
+listed facilities in the 55 countries,189,189,pass,
+survey shares outside 0 to 100,0,0,pass,
+countries with Ember generation data,54,55,explained,Western Sahara: not in Ember's country list.
+countries with World Bank population,54,55,explained,Western Sahara: no World Bank population.
+countries with an Enterprise Survey since 2020,50,55,explained,"Algeria, Eritrea, Libya, Sudan, Western Sahara: no Enterprise Survey since 2020, so left out of the reliability test."
+surveys reporting outages per month but a median outage of 0 hours,10,0,explained,"The survey publishes only the median outage length, and it is 0 in these rounds although firms report an average of one or more outages a month. Outage hours are shown but not used in the tests."
